@@ -31,3 +31,8 @@ faiss-cpu>=1.11,<2.0
 
 # Utilities
 pandas>=2.3,<3.0
+
+
+# Document Loaders
+langchain-community>=0.4.0
+langchain-classic>=1.0.0,<2.0.0
