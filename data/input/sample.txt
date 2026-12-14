@@ -1,9 +1,25 @@
-Artificial Intelligence (AI) enables machines to perform tasks that normally require human intelligence.
+Python Programming
 
-Machine Learning is a subset of AI where systems learn patterns from historical data.
+Python is a popular programming language.
+It is easy to learn and understand.
+Python is widely used in web development,
+data science, artificial intelligence and automation.
 
-Deep Learning uses neural networks with multiple layers to solve complex problems such as image recognition and natural language processing.
+Java Programming
 
-Generative AI is capable of creating new content including text, images, audio and code.
+Java is an object-oriented programming language.
+It supports classes, objects, inheritance and polymorphism.
+Java is widely used for enterprise applications.
 
-Large Language Models (LLMs) such as GPT and Gemini are examples of Generative AI systems.
+LangChain Framework
+LangChain is a framework for developing applications
+powered by Large Language Models.
+It provides different components such as document
+loaders, text splitters, embeddings and retrievers.
+
+Retrieval Augmented Generation
+
+RAG stands for Retrieval Augmented Generation.
+It retrieves relevant information from external documents.
+The retrieved information is provided to an LLM
+to generate context-aware answers.
