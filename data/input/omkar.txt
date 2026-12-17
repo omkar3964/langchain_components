@@ -1,0 +1,126 @@
+# PROFESSIONAL PROFILE
+
+Name: Omkar Malbhare
+Location: Pune, Maharashtra
+Degree: Bachelor of Engineering (B.E.) in Artificial Intelligence and Data Science
+College: Parvatibai Genba Moze College of Engineering, Pune
+Graduation Period: 2022–2026
+CGPA: 9.02/10
+
+## PROFESSIONAL SUMMARY
+
+Omkar Malbhare is an Engineering graduate in Artificial Intelligence and Data Science with a CGPA of 9.02/10. He has a foundation in Java, programming fundamentals, full-stack development, and software testing.
+
+He has hands-on experience building web applications using React.js, Node.js, Express.js, and MongoDB. He also has practical knowledge of Selenium WebDriver, TestNG, manual testing, and API testing using Postman.
+
+He is familiar with REST APIs, database management, debugging, Git-based workflows, and CI/CD.
+
+## TECHNICAL SKILLS
+
+Programming Languages:
+Java, JavaScript, C++, Python, SQL.
+
+Frontend Development:
+React.js, HTML5, CSS3, Tailwind CSS.
+
+Backend Development:
+Node.js, Express.js, RESTful APIs, MongoDB, MySQL.
+
+Software Testing:
+Selenium WebDriver, TestNG, Manual Testing, API Testing using Postman, Apache POI.
+
+Development and DevOps Tools:
+Git, GitHub, Docker, CI/CD, AWS S3, AWS EC2, AWS ECR.
+
+## PROFESSIONAL EXPERIENCE
+
+Position: Web Operations Intern
+Company: TechGeekConnect Technologies
+Location: Pune
+Duration: January 2025 – February 2025.
+
+Responsibilities:
+
+1. Developed backend functionalities for a MERN stack application using Node.js and Express.js.
+2. Implemented RESTful APIs to handle application requests and enable seamless frontend-backend communication.
+3. Implemented JWT-based authentication middleware to authenticate users and protect restricted backend routes.
+4. Designed MongoDB schemas and Mongoose models and implemented CRUD operations for application data management.
+
+## PROJECT 1: QUICKHEALTH – MERN VIDEO CONSULTATION PLATFORM
+
+Project Type: Healthcare Web Application
+Technology Stack: MongoDB, Express.js, React.js, Node.js, WebRTC, Socket.IO, Cloudinary, Razorpay, JWT.
+
+Project Description:
+
+QuickHealth is a MERN-based healthcare platform designed to support appointment scheduling, doctor availability management, and patient-doctor video consultations.
+
+Key Features and Implementation:
+
+1. Independently designed and developed the full-stack healthcare application using the MERN stack.
+2. Implemented backend APIs using Node.js and Express.js.
+3. Integrated JWT-based authentication to provide secure application access.
+4. Integrated WebRTC and Socket.IO to enable real-time patient-doctor video communication.
+5. Integrated Cloudinary for media management.
+6. Developed responsive user interfaces using React.js.
+7. Configured Razorpay in test mode to validate payment workflows.
+
+## PROJECT 2: MEDICAL INSURANCE COST PREDICTION
+
+Project Type: Machine Learning Application
+Technology Stack: Python, Pandas, Scikit-learn, Gradient Boosting, MLflow, DVC, Docker, AWS ECR, AWS EKS, CI/CD, Prometheus, Grafana.
+
+Project Description:
+
+Developed a machine learning application to predict individual medical insurance costs using the Gradient Boosting algorithm. The model achieved an R-squared (R²) score of 0.84.
+
+Key Features and Implementation:
+
+1. Developed a medical insurance cost prediction model using Gradient Boosting.
+2. Achieved an R² score of 0.84.
+3. Implemented reproducible machine learning pipelines using MLflow for experiment tracking.
+4. Used DVC for data and model versioning.
+5. Containerized the application using Docker.
+6. Deployed the containerized application on AWS EKS.
+7. Implemented CI/CD automation for deployment.
+8. Integrated Prometheus and Grafana for application monitoring.
+
+## PROJECT 3: SUVISWANARAYANI FOODS – E-COMMERCE FOOD ORDERING PLATFORM
+
+Project Type: Full-Stack E-Commerce Web Application
+Technology Stack: MongoDB, Express.js, React.js, Node.js, REST APIs, JWT, Razorpay.
+
+Project Description:
+
+Developed a full-stack e-commerce platform for homemade food products. The application enables customers to browse products, manage shopping carts, and place orders online.
+
+Key Features and Implementation:
+
+1. Developed a full-stack e-commerce platform for homemade food products.
+2. Enabled customers to browse available products.
+3. Implemented shopping cart functionality.
+4. Developed online order placement workflows.
+5. Implemented RESTful APIs for application functionality.
+6. Integrated JWT-based authentication for secure user access.
+7. Developed responsive user interfaces.
+8. Integrated Razorpay in test mode for payment workflow validation.
+9. Implemented order-status notifications to improve order tracking.
+
+## EDUCATION
+
+Bachelor of Engineering (B.E.) in Artificial Intelligence and Data Science:
+College: Parvatibai Genba Moze College of Engineering, Pune.
+Duration: 2022–2026.
+CGPA: 9.02/10.
+
+Class XII (HSC):
+Institution: Bhairavnath Vidyalaya, Khutbav, Pune.
+Year: 2022.
+Percentage: 72%.
+
+## ACHIEVEMENTS AND CERTIFICATIONS
+
+1. Achieved Class Topper distinction in B.E. Artificial Intelligence and Data Science with a CGPA of 9.02/10.
+2. Solved 200+ DSA problems across GeeksforGeeks and LeetCode, strengthening problem-solving and algorithmic skills.
+3. Certified in MERN Stack Full Stack Development, covering modern web application development.
+4. Certified in Machine Learning and Data Science, covering core concepts and practical applications.
